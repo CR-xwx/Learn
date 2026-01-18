@@ -1,0 +1,22 @@
+{
+  "version": "2.0.0",
+  "tasks": [
+    {
+      "label": "build (mingw + jsoncpp dynamic)",
+      "type": "shell",
+      "command": "g++",
+      "args": [
+        "${workspaceFolder}/src/jsonTest.cpp",
+        "-I", "C:/DaiMa/vcpkg/installed/x64-mingw-dynamic/include",
+        "-L", "C:/DaiMa/vcpkg/installed/x64-mingw-dynamic/lib",
+        "-ljsoncpp",
+        "-o", "${workspaceFolder}/src/jsonTest.exe"
+      ],
+      "problemMatcher": ["$gcc"],
+      "group": {
+        "kind": "build",
+        "isDefault": true
+      }
+    }
+  ]
+}
